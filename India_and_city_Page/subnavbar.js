@@ -1,7 +1,7 @@
 const options = {
 	method: 'GET',
 	headers: {
-		'X-RapidAPI-Key': 'c71164da45msh1f47a14d576454dp1f583ajsn5864dad38a50',
+		'X-RapidAPI-Key': process.env ? process.env.RAPIDAPI_KEY || 'demo-key-fallback' : 'c71164da45msh1f47a14d576454dp1f583ajsn5864dad38a50',
 		'X-RapidAPI-Host': 'free-news.p.rapidapi.com'
 	}
 };
